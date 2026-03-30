@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Suraj Mishra | MERN Stack Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">SM</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about" onclick="toggleMenu()">About</a></li>
+    <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+    <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+    <li><a href="#certifications" onclick="toggleMenu()">Certs</a></li>
+    <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+    <li class="mobile-only"><a href="suraj mishra resume.pdf" download class="btn-primary" style="font-size: 0.9rem; padding: 0.6rem 1.2rem; margin-top: 0.5rem">⬇ Resume</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:1.5rem;">
+    <a href="suraj mishra resume.pdf" download class="nav-cta desktop-only">⬇ Resume</a>
+    <div class="mobile-menu-btn" onclick="toggleMenu()">☰</div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-content fade-up">
+      <div class="hero-tag">Available for Internships</div>
+      <h1>Suraj<br/><span>Mishra</span></h1>
+      <p class="hero-sub">MERN Stack Developer & Computer Science Undergraduate building fast, user-centric web experiences from Lucknow, UP.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">View My Work →</a>
+        <a href="suraj mishra resume.pdf" download class="btn-secondary">⬇ Download Resume</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="stat-num">3+</div>
+          <div class="stat-label">Projects Built</div>
+        </div>
+        <div>
+          <div class="stat-num">150+</div>
+          <div class="stat-label">LeetCode Days</div>
+        </div>
+        <div>
+          <div class="stat-num">8.2</div>
+          <div class="stat-label">SGPA</div>
+        </div>
+        <div>
+          <div class="stat-num">5★</div>
+          <div class="stat-label">HackerRank Java</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image-wrap fade-up" style="animation-delay: 0.2s;">
+      <!-- Replace 'profile.jpg' with your actual image file name! -->
+      <img src="images\profile.jpeg" alt="Suraj Mishra" class="hero-image" />
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-header fade-up">
+    <div class="section-tag">About Me</div>
+    <h2>Who I <em>am</em></h2>
+  </div>
+  <div class="about-grid fade-up">
+    <div class="about-text">
+      <p>I'm a <strong>passionate Computer Science undergraduate</strong> at SR Institute of Management and Technology, Lucknow with a strong grip on data structures, algorithms, and full-stack web development.</p>
+      <p>I specialise in the <strong>MERN stack</strong> — MongoDB, Express.js, React, and Node.js — and love building high-quality, user-centric applications that solve real problems.</p>
+      <p>Currently seeking a <strong>Software Developer internship</strong> or entry-level opportunity to grow and contribute.</p>
+      <div class="about-badges">
+        <span class="badge">Problem Solver</span>
+        <span class="badge">Critical Thinker</span>
+        <span class="badge">Team Player</span>
+        <span class="badge">Fast Learner</span>
+      </div>
+    </div>
+    <div class="about-cards">
+      <div class="info-card">
+        <div class="info-icon green">🎓</div>
+        <div>
+          <div class="info-label">Education</div>
+          <div class="info-val">B.Tech CS — SRIMT Lucknow</div>
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="info-icon purple">📍</div>
+        <div>
+          <div class="info-label">Location</div>
+          <div class="info-val">Lucknow, Uttar Pradesh</div>
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="info-icon blue">📧</div>
+        <div>
+          <div class="info-label">Email</div>
+          <div class="info-val">surajpandit8122004@gmail.com</div>
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="info-icon green">📱</div>
+        <div>
+          <div class="info-label">Phone</div>
+          <div class="info-val">+91 70803 93974</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="skills-bg">
+  <div class="section-header fade-up">
+    <div class="section-tag">Technical Skills</div>
+    <h2>What I <em>work with</em></h2>
+  </div>
+  <div class="skills-grid fade-up">
+    <div class="skill-card">
+      <div class="skill-category">Languages</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">Java</span>
+        <span class="skill-tag">C</span>
+        <span class="skill-tag">JavaScript</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-category">Frontend</div>
+      <div class="skill-tags">
+        <span class="skill-tag">React</span>
+        <span class="skill-tag">HTML</span>
+        <span class="skill-tag">CSS</span>
+        <span class="skill-tag">Bootstrap</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-category">Backend</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Node.js</span>
+        <span class="skill-tag">Express.js</span>
+        <span class="skill-tag">Socket.io</span>
+        <span class="skill-tag">REST APIs</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-category">Databases</div>
+      <div class="skill-tags">
+        <span class="skill-tag">MongoDB</span>
+        <span class="skill-tag">SQL</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-category">Tools</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Git</span>
+        <span class="skill-tag">GitHub</span>
+        <span class="skill-tag">VS Code</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-category">Soft Skills</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Problem Solving</span>
+        <span class="skill-tag">Critical Thinking</span>
+        <span class="skill-tag">Team Work</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-header fade-up">
+    <div class="section-tag">Projects</div>
+    <h2>Things I've <em>built</em></h2>
+  </div>
+  <div class="projects-grid fade-up">
+    <div class="project-card">
+      <div class="project-num">01</div>
+      <div class="project-title">Real-Time Tracking System</div>
+      <p class="project-desc">A real-time tracking application leveraging WebSockets for live location updates and RESTful APIs for seamless backend communication.</p>
+      <div class="project-stack">
+        <span class="stack-tag">Node.js</span>
+        <span class="stack-tag">Express.js</span>
+        <span class="stack-tag">Socket.io</span>
+        <span class="stack-tag">REST API</span>
+      </div>
+    </div>
+    <div class="project-card">
+      <div class="project-num">02</div>
+      <div class="project-title">Expense Tracker</div>
+      <p class="project-desc">A full-stack expense tracking web app enabling users to log, categorise, and monitor expenses with a responsive React UI and MongoDB backend.</p>
+      <div class="project-stack">
+        <span class="stack-tag">React</span>
+        <span class="stack-tag">Node.js</span>
+        <span class="stack-tag">Express.js</span>
+        <span class="stack-tag">MongoDB</span>
+        <span class="stack-tag">Bootstrap</span>
+      </div>
+    </div>
+    <div class="project-card">
+      <div class="project-num">03</div>
+      <div class="project-title">Scrap Management Website</div>
+      <p class="project-desc">A full MERN stack platform for scrap booking with dynamic routing, state management in React, and a REST API for seamless booking operations.</p>
+      <div class="project-stack">
+        <span class="stack-tag">MongoDB</span>
+        <span class="stack-tag">Express.js</span>
+        <span class="stack-tag">React</span>
+        <span class="stack-tag">Node.js</span>
+        <span class="stack-tag">REST API</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="certs-bg">
+  <div class="section-header fade-up">
+    <div class="section-tag">Certifications</div>
+    <h2>What I've <em>earned</em></h2>
+  </div>
+  <div class="certs-grid fade-up">
+    <div class="cert-card">
+      <div class="cert-img-wrap" onclick="openLightbox(this)">
+        <div class="cert-placeholder">
+          <div class="cert-icon">🏆</div>
+          <p>Add certificate image</p>
+        </div>
+      </div>
+      <div class="cert-info">
+        <div class="cert-name">Backend Development</div>
+        <div class="cert-issuer">KG Coding</div>
+        <div class="cert-upload-hint">Replace placeholder with your certificate image</div>
+      </div>
+    </div>
+    <div class="cert-card">
+      <div class="cert-img-wrap" onclick="openLightbox(this)">
+        <img src="images/Screenshot 2026-03-30 193247.png" alt="UI/UX Development using ChatGPT Certificate">
+      </div>
+      <div class="cert-info">
+        <div class="cert-name">UI/UX Development using ChatGPT</div>
+        <div class="cert-issuer">SkillUp</div>
+      </div>
+    </div>
+    <div class="cert-card">
+      <div class="cert-img-wrap" onclick="openLightbox(this)">
+        <img src="images/tryst IIT Delhi.jpeg" alt="Web Development Workshop Certificate">
+      </div>
+      <div class="cert-info">
+        <div class="cert-name">Web Development Workshop</div>
+        <div class="cert-issuer">IIT Delhi</div>
+      </div>
+    </div>
+  </div>
+  <p style="margin-top:2rem;color:var(--muted);font-size:0.85rem;font-style:italic;">
+    💡 To add certificate images: replace the placeholder divs in the HTML with <code style="background:rgba(255,255,255,0.06);padding:2px 8px;border-radius:4px">&lt;img src="your-cert.jpg"&gt;</code> inside each <code style="background:rgba(255,255,255,0.06);padding:2px 8px;border-radius:4px">.cert-img-wrap</code>
+  </p>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+  <div class="section-header fade-up">
+    <div class="section-tag">Achievements</div>
+    <h2>Technical <em>milestones</em></h2>
+  </div>
+  <div class="achieve-grid fade-up">
+    <div class="achieve-card">
+      <div class="achieve-dot"></div>
+      <div class="achieve-text"><strong>50-Day Badge</strong> on LeetCode for consistent daily problem solving</div>
+    </div>
+    <div class="achieve-card">
+      <div class="achieve-dot"></div>
+      <div class="achieve-text"><strong>100-Day Badge</strong> on LeetCode — 100 days of continuous coding</div>
+    </div>
+    <div class="achieve-card">
+      <div class="achieve-dot"></div>
+      <div class="achieve-text"><strong>150-Day Badge</strong> on LeetCode — exceptional consistency milestone</div>
+    </div>
+    <div class="achieve-card">
+      <div class="achieve-dot"></div>
+      <div class="achieve-text"><strong>5-Star Rating</strong> in Java Programming on HackerRank</div>
+    </div>
+  </div>
+</section>
+
+<!-- RESUME DOWNLOAD -->
+<section class="resume-section">
+  <div class="resume-box fade-up">
+    <h3>Download My Resume</h3>
+    <p>Get a full overview of my skills, experience, and education in a clean one-page PDF.</p>
+    <a href="suraj mishra resume.pdf" download class="download-btn">⬇ Download Resume (PDF)</a>
+    <div class="resume-meta">Suraj Mishra · MERN Stack Developer · Updated 2024</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-header fade-up">
+    <div class="section-tag">Contact</div>
+    <h2>Let's <em>connect</em></h2>
+  </div>
+  <div class="contact-grid fade-up">
+    <div class="contact-info">
+      <h3>Open to opportunities</h3>
+      <p>Looking for internships and entry-level developer roles. Feel free to reach out via email or connect on LinkedIn and GitHub.</p>
+      <div class="contact-links">
+        <a href="mailto:surajpandit8122004@gmail.com" class="contact-link">
+          <div class="contact-link-icon">✉️</div>
+          <div>
+            <div class="contact-link-label">Email</div>
+            <div class="contact-link-text">surajpandit8122004@gmail.com</div>
+          </div>
+        </a>
+        <a href="tel:+917080393974" class="contact-link">
+          <div class="contact-link-icon">📱</div>
+          <div>
+            <div class="contact-link-label">Phone</div>
+            <div class="contact-link-text">+91 70803 93974</div>
+          </div>
+        </a>
+        <a href="https://github.com" target="_blank" class="contact-link">
+          <div class="contact-link-icon">💻</div>
+          <div>
+            <div class="contact-link-label">GitHub</div>
+            <div class="contact-link-text">github.com/suraj</div>
+          </div>
+        </a>
+        <a href="https://linkedin.com" target="_blank" class="contact-link">
+          <div class="contact-link-icon">🔗</div>
+          <div>
+            <div class="contact-link-label">LinkedIn</div>
+            <div class="contact-link-text">linkedin.com/in/suraj</div>
+          </div>
+        </a>
+      </div>
+    </div>
+    <form id="contactForm" class="contact-form" action="https://formsubmit.co/surajpandit8122004@gmail.com" method="POST">
+      <!-- Hidden field to disable captcha for seamless user experience (optional) -->
+      <input type="hidden" name="_captcha" value="false">
+      <!-- Hidden field to specify where to redirect after submit, or leave as default -->
+      <input type="hidden" name="_next" value="https://suraj-portfolio.vercel.app/thanks.html">
+      
+      <div class="form-group">
+        <label>Your Name</label>
+        <input type="text" name="name" placeholder="John Doe" required/>
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" name="email" placeholder="john@example.com" required/>
+      </div>
+      <div class="form-group">
+        <label>Message</label>
+        <textarea name="message" rows="4" placeholder="Hi Suraj, I'd like to discuss..." required></textarea>
+      </div>
+      <button type="submit" class="form-submit">Send Message →</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>Designed & built by <span>Suraj Mishra</span> · MERN Stack Developer · Lucknow, UP · 2024</p>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <span class="lightbox-close">✕</span>
+  <img id="lightbox-img" src="" alt="Certificate"/>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
